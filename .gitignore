@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+cache/
+last_source.json
+starter/
+config.json
